@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|c:\\users\\muawi\\source\\repos\\mvcrevision\\mvcrevision\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|solutionrelative:mvcrevision\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|c:\\users\\muawi\\source\\repos\\mvcrevision\\mvcrevision\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|solutionrelative:mvcrevision\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|c:\\users\\muawi\\source\\repos\\mvcrevision\\mvcrevision\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|solutionrelative:mvcrevision\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|c:\\users\\muawi\\source\\repos\\mvcrevision\\mvcrevision\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|solutionrelative:mvcrevision\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|c:\\users\\muawi\\source\\repos\\mvcrevision\\mvcrevision\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|solutionrelative:mvcrevision\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|c:\\users\\muawi\\source\\repos\\mvcrevision\\mvcrevision\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|solutionrelative:mvcrevision\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|c:\\users\\muawi\\source\\repos\\mvcrevision\\mvcrevision\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|solutionrelative:mvcrevision\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Migrations\\20250729132034_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MVCRevision\\Migrations\\20250729132034_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|c:\\users\\muawi\\source\\repos\\mvcrevision\\mvcrevision\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|solutionrelative:mvcrevision\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|c:\\users\\muawi\\source\\repos\\mvcrevision\\mvcrevision\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|solutionrelative:mvcrevision\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|c:\\users\\muawi\\source\\repos\\mvcrevision\\mvcrevision\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FE5346-EDC2-4B04-BDCF-C9F5A8A129CE}|MVCRevision\\MVCRevision.csproj|solutionrelative:mvcrevision\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MVCRevision\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MVCRevision\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwCMAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T13:28:35.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Views\\Customers\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCRevision\\Views\\Customers\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Views\\Customers\\Index.cshtml",
+              "RelativeToolTip": "MVCRevision\\Views\\Customers\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T13:27:04.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "MVCRevision\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "MVCRevision\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T13:23:26.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "MVCRevision\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "MVCRevision\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T13:22:46.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "MVCRevision\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "MVCRevision\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T13:22:02.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250729132034_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Migrations\\20250729132034_InitialCreate.cs",
+              "RelativeDocumentMoniker": "MVCRevision\\Migrations\\20250729132034_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Migrations\\20250729132034_InitialCreate.cs",
+              "RelativeToolTip": "MVCRevision\\Migrations\\20250729132034_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T13:20:34.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MVCRevision\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "MVCRevision\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T13:18:40.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Program.cs",
+              "RelativeDocumentMoniker": "MVCRevision\\Program.cs",
+              "ToolTip": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Program.cs",
+              "RelativeToolTip": "MVCRevision\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T13:17:57.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "MVCRevision\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Models\\Order.cs",
+              "RelativeToolTip": "MVCRevision\\Models\\Order.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T13:16:03.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "MVCRevision\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Models\\Customer.cs",
+              "RelativeToolTip": "MVCRevision\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T13:15:45.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "MVCRevision\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Muawi\\source\\repos\\MVCRevision\\MVCRevision\\Models\\Product.cs",
+              "RelativeToolTip": "MVCRevision\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T13:10:29.835Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
